@@ -9,5 +9,33 @@
   "harness_revision": "c3cc674c329f4bbd68aeccbe70e4f853dbaeba06",
   "repository": "lean4human/L4H-20261225-212907-DA36-WeissFinishingMatrixCollision",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "dba491721b6279dc6bf9ebbf1fc3ac1a2e3c8d9531c5666eea0a9389c85e43ac",
+      "source": {
+        "revision": "63cce06262dae4a67110255c23cd38d628aab90b",
+        "path": "README.md",
+        "sha256": "63d327912c449c900030bdccfc6501e366407e221343cb1e60f6413415c470a2",
+        "authors": [
+          "Philip Weiss"
+        ],
+        "locator": "Philip Weiss, MathOverflow 519774, first revision, December 17, 2026, first five paragraphs, ending with the question about any other nonisomorphic pair. Author comment 1357224 clarifies equality.",
+        "prior_credit": "Philip Weiss asked this question on MathOverflow and clarified the relabeling convention. The uniform case is due to László Lovász and Peter Winkler, answering a question of Ronald L. Graham."
+      },
+      "reading": {
+        "en": {
+          "statement": "Let $G$ be a finite connected simple undirected graph on $n\\ge 2$ vertices. Start a walk at $x$. At each step choose a neighbor of the current vertex uniformly at random. Stop as soon as every vertex has been visited. Write $p^G_{xy}$ for the probability that $y$ is the last vertex visited for the first time, and let $P_G=(p^G_{xy})$.\n\nFor a second such graph $H$ of the same order, say the matrices agree if there is a single bijection $\\sigma:V(G)\\to V(H)$ with $p^G_{xy}=p^H_{\\sigma(x)\\sigma(y)}$ for all $x,y$.\n\nDo there exist an integer $n\\ge2$ and two such nonisomorphic graphs $G,H$ whose matrices agree, other than the unordered pair consisting of the cycle $C_n$ and the complete graph $K_n$?",
+          "title": "Can another pair of nonisomorphic graphs have the same finishing matrix",
+          "value": "A new pair would exhibit two distinct graph structures with the same nonuniform finishing data. A negative answer would establish that the known pair is the only ambiguity."
+        },
+        "zh": {
+          "statement": "设 $G$ 是有 $n\\ge 2$ 个顶点的有限连通无向简单图。从顶点 $x$ 出发，每步在当前顶点的邻点中等概率选取下一个顶点，直到所有顶点都已访问。用 $p^G_{xy}$ 表示最后才被访问到的新顶点是 $y$ 的概率，令 $P_G=(p^G_{xy})$。\n\n对同样有 $n$ 个顶点的另一张有限连通无向简单图 $H$，若存在同一个双射 $\\sigma:V(G)\\to V(H)$，使所有 $x,y$ 都满足 $p^G_{xy}=p^H_{\\sigma(x)\\sigma(y)}$，就称两个矩阵相同。\n\n是否存在整数 $n\\ge 2$ 及两张这样的非同构图 $G,H$，使两个矩阵相同，且这对图并非由圈图 $C_n$ 和完全图 $K_n$ 组成？",
+          "title": "还存在终点概率矩阵相同的非同构图对吗",
+          "value": "若找到新的一对图，就能说明结构不同的图也可能有相同的非均匀终点分布。若答案是否定的，就只有圈图与完全图这一种例外。"
+        }
+      }
+    }
+  }
 }

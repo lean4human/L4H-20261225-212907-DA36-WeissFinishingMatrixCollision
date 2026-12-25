@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "open-question",
-      "state": "preparing",
-      "target_digest": "dba491721b6279dc6bf9ebbf1fc3ac1a2e3c8d9531c5666eea0a9389c85e43ac",
-      "source": {
-        "revision": "63cce06262dae4a67110255c23cd38d628aab90b",
-        "path": "README.md",
-        "sha256": "63d327912c449c900030bdccfc6501e366407e221343cb1e60f6413415c470a2",
-        "authors": [
-          "Philip Weiss"
-        ],
-        "locator": "Philip Weiss, MathOverflow 519774, first revision, December 17, 2026, first five paragraphs, ending with the question about any other nonisomorphic pair. Author comment 1357224 clarifies equality.",
-        "prior_credit": "Philip Weiss asked this question on MathOverflow and clarified the relabeling convention. The uniform case is due to László Lovász and Peter Winkler, answering a question of Ronald L. Graham."
-      },
       "reading": {
         "en": {
           "statement": "Let $G$ be a finite connected simple undirected graph on $n\\ge 2$ vertices. Start a walk at $x$. At each step choose a neighbor of the current vertex uniformly at random. Stop as soon as every vertex has been visited. Write $p^G_{xy}$ for the probability that $y$ is the last vertex visited for the first time, and let $P_G=(p^G_{xy})$.\n\nFor a second such graph $H$ of the same order, say the matrices agree if there is a single bijection $\\sigma:V(G)\\to V(H)$ with $p^G_{xy}=p^H_{\\sigma(x)\\sigma(y)}$ for all $x,y$.\n\nDo there exist an integer $n\\ge2$ and two such nonisomorphic graphs $G,H$ whose matrices agree, other than the unordered pair consisting of the cycle $C_n$ and the complete graph $K_n$?",
@@ -35,7 +23,43 @@
           "title": "还存在终点概率矩阵相同的非同构图对吗",
           "value": "若找到新的一对图，就能说明结构不同的图也可能有相同的非均匀终点分布。若答案是否定的，就只有圈图与完全图这一种例外。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "Any finite order at least two is allowed. The cycle and complete pair is excluded in both orders. Isomorphism on any bijection disqualifies the pair.",
+        "correspondence": {
+          "conclusion": "Some nonisomorphic pair outside the known exception agrees after one simultaneous permutation.",
+          "correspondence": "The weight of a tour is the product of reciprocal neighbor counts at each departure. Summing over the subtype of valid tours and over all lengths counts each possible stopped walk once. Nonnegative extended real sums avoid a default value for divergent real series. The diagonal event is empty for at least two vertices. The adjacency test quantifies over all bijections separately from the permutation witnessing equal matrices. A single permutation acts on both matrix indices.",
+          "definitions": "All vertices have labels from a finite type of size n. Graphs are simple, undirected and connected. A tour is a path starting at x and ending upon its first visit to y, with every other vertex already seen. A connected graph of degree two everywhere with at least three vertices is a cycle.",
+          "hypotheses": "Two connected simple graphs of the same order, a common permutation of both axes and no adjacency isomorphism. The familiar pair is excluded.",
+          "reviewer": "site-review-IdvY61PCLPHMUUfBzkscqwvLe2SEkGiIak_8Rm1mkGA",
+          "scope": "Any finite order at least two is allowed. The cycle and complete pair is excluded in both orders. Isomorphism on any bijection disqualifies the pair.",
+          "source_statement": "Let $G$ be a finite connected simple undirected graph on $n\\ge 2$ vertices. Start a walk at $x$. At each step choose a neighbor of the current vertex uniformly at random. Stop as soon as every vertex has been visited. Write $p^G_{xy}$ for the probability that $y$ is the last vertex visited for the first time, and let $P_G=(p^G_{xy})$.\n\nFor a second such graph $H$ of the same order, say the matrices agree if there is a single bijection $\\sigma:V(G)\\to V(H)$ with $p^G_{xy}=p^H_{\\sigma(x)\\sigma(y)}$ for all $x,y$.\n\nDo there exist an integer $n\\ge2$ and two such nonisomorphic graphs $G,H$ whose matrices agree, other than the unordered pair consisting of the cycle $C_n$ and the complete graph $K_n$?"
+        },
+        "dependencies": "Simple graph connectivity, cardinality of neighbor sets, finite products, nonnegative extended real sums and vertex bijections.",
+        "domains": "All vertices have labels from a finite type of size n. Graphs are simple, undirected and connected. A tour is a path starting at x and ending upon its first visit to y, with every other vertex already seen. A connected graph of degree two everywhere with at least three vertices is a cycle.",
+        "evidence": {
+          "audit_sha256": "15ed6f03ec4d1e58ff21a0cb91cd5e91a2b6d86fde2252df5b0d63eb994a3d75",
+          "owner_pull_request": 1,
+          "proposal_sha256": "7e9ba1a10103c1cec503e8105effa61a5b56ac4113a58fa8b4d8c25490f34f9d"
+        },
+        "nonvacuity": "The two-vertex complete graph has one possible first step. From order four onward the cycle and the complete graph are distinct and supply the known comparison.",
+        "preparer": "site-publication-63cce06262dae4a67110255c23cd38d628aab90b",
+        "reviewer": "site-review-IdvY61PCLPHMUUfBzkscqwvLe2SEkGiIak_8Rm1mkGA",
+        "source_sha256": "63d327912c449c900030bdccfc6501e366407e221343cb1e60f6413415c470a2",
+        "target_digest": "dba491721b6279dc6bf9ebbf1fc3ac1a2e3c8d9531c5666eea0a9389c85e43ac"
+      },
+      "source": {
+        "authors": [
+          "Philip Weiss"
+        ],
+        "locator": "Philip Weiss, MathOverflow 519774, first revision, December 17, 2026, first five paragraphs, ending with the question about any other nonisomorphic pair. Author comment 1357224 clarifies equality.",
+        "path": "README.md",
+        "prior_credit": "Philip Weiss asked this question on MathOverflow and clarified the relabeling convention. The uniform case is due to László Lovász and Peter Winkler, answering a question of Ronald L. Graham.",
+        "revision": "63cce06262dae4a67110255c23cd38d628aab90b",
+        "sha256": "63d327912c449c900030bdccfc6501e366407e221343cb1e60f6413415c470a2"
+      },
+      "state": "ready",
+      "target_digest": "dba491721b6279dc6bf9ebbf1fc3ac1a2e3c8d9531c5666eea0a9389c85e43ac"
     }
   }
 }
